@@ -3,6 +3,7 @@ titel: "3. Pathologie Herz"
 
 fragen:
   - folie: 1
+    thema: Chronischer Sauerstoffmangel
     frage: Welche Zeichen entstehen durch chronischen Sauerstoffmangel über Jahre?
     antworten:
       - Trommelschlegelfinger
@@ -13,6 +14,7 @@ fragen:
     erklaerung: Akuter O₂-Mangel führt eher zu Tachykardie – das Herz kompensiert, indem es schneller schlägt.
 
   - folie: 2
+    thema: Herzinsuffizienz
     frage: Welches Symptom spricht für ein Rückwärtsversagen des LINKEN Herzens?
     antworten:
       - Beinödeme
@@ -23,6 +25,7 @@ fragen:
     erklaerung: Beim Linksherz staut das Blut in die Lunge zurück. Beinödeme, Aszites und gestaute Halsvenen sprechen für eine Rechtsherzinsuffizienz.
 
   - folie: 2
+    thema: Herzinsuffizienz
     frage: Warum kommt es bei Herzinsuffizienz zur Nykturie?
     antworten:
       - Die Niere filtert nachts mehr Salz.
@@ -32,6 +35,7 @@ fragen:
     richtig: B
 
   - folie: 3
+    thema: Herzinsuffizienz
     frage: Was bedeutet NYHA-Stadium 3?
     antworten:
       - Beschwerdefrei, normal belastbar
@@ -41,6 +45,7 @@ fragen:
     richtig: C
 
   - folie: 3
+    thema: Angeborene Herzfehler
     frage: Welche Virusinfektion der Mutter in der Schwangerschaft kann einen angeborenen Herzfehler verursachen?
     antworten:
       - Röteln
@@ -50,6 +55,7 @@ fragen:
     richtig: A
 
   - folie: 4
+    thema: Angeborene Herzfehler
     frage: Wann zeigen sich kleine angeborene Herzfehler oft erst?
     antworten:
       - Unmittelbar nach der Geburt
@@ -60,6 +66,7 @@ fragen:
     erklaerung: Die Fehler sind ggf. so klein, dass sie im Kindes- und Jugendalter nicht bemerkt werden.
 
   - folie: 5
+    thema: Angeborene Herzfehler
     frage: Welcher Befund ist typisch für einen persistierenden Ductus arteriosus botalli?
     antworten:
       - Spätsystolischer Klick
@@ -70,6 +77,7 @@ fragen:
     erklaerung: Dazu kommt eine große Blutdruckamplitude.
 
   - folie: 5
+    thema: Angeborene Herzfehler
     frage: Welcher Bestandteil der Fallot-Tetralogie bestimmt das klinische Bild?
     antworten:
       - Ventrikelseptumdefekt
@@ -80,6 +88,7 @@ fragen:
     erklaerung: Das Blut weicht über den VSD in die linke Kammer aus – venöses Blut gelangt in den großen Kreislauf (blue babies, Hockstellung).
 
   - folie: 6
+    thema: Erworbene Herzklappenfehler
     frage: "Große Blutdruckamplitude, pulssynchrones Kopfnicken, Wasserhammerpuls: Welcher Herzfehler liegt vor?"
     antworten:
       - Aortenstenose
@@ -90,6 +99,7 @@ fragen:
     erklaerung: Diastolikum am 2. ICR rechts. Die Aortenstenose hat dagegen eine kleine Blutdruckamplitude.
 
   - folie: 6
+    thema: Erworbene Herzklappenfehler
     frage: Welche Befunde sind typisch für eine Mitralstenose?
     antworten:
       - Paukender 1. Herzton
@@ -100,6 +110,7 @@ fragen:
     erklaerung: Das Systolikum mit Fortleitung in die Axilla gehört zur Mitralinsuffizienz.
 
   - folie: 7
+    thema: Angeborene Herzfehler
     frage: "Obere Körperhälfte: Hypertonie, warme rote Haut – untere Körperhälfte: Hypotonie, kalte blasse Haut. Woran denken Sie?"
     antworten:
       - Aorteninsuffizienz
@@ -110,6 +121,7 @@ fragen:
     erklaerung: Verengung der Aorta meist nach den 3 Abgängen des Aortenbogens.
 
   - folie: 7
+    thema: Erworbene Herzklappenfehler
     frage: Welcher Auskultationsbefund ist typisch für einen Mitralprolaps?
     antworten:
       - Maschinengeräusch
@@ -120,6 +132,7 @@ fragen:
     erklaerung: Komplikation des Mitralprolaps ist die Mitralklappeninsuffizienz.
 
   - folie: 8
+    thema: Rheumatisches Fieber
     frage: Welche Infektion geht dem rheumatischen Fieber am häufigsten voraus?
     antworten:
       - Virale Bronchitis
@@ -130,6 +143,7 @@ fragen:
     erklaerung: In ca. 90 % eine Streptokokken-Angina, meist zwischen dem 3. und 16. Lebensjahr.
 
   - folie: 9
+    thema: Rheumatisches Fieber
     frage: Welche Herzklappe ist beim rheumatischen Fieber am häufigsten betroffen?
     antworten:
       - Mitralklappe
@@ -140,6 +154,7 @@ fragen:
     erklaerung: Mitralklappe ca. 80 %, Aortenklappe ca. 20 %.
 
   - folie: 9
+    thema: Bakterielle Endokarditis
     frage: Bei welcher Gelegenheit kann es typischerweise zu einer bakteriellen Endokarditis an einer vorgeschädigten Klappe kommen?
     antworten:
       - Bei einer Zahnbehandlung
@@ -150,6 +165,7 @@ fragen:
     erklaerung: "Bakteriämie z. B. mit Streptococcus viridans – deshalb Prophylaxe: Antibiotika vor jedem Zahnarztbesuch."
 
   - folie: 10
+    thema: Bakterielle Endokarditis
     frage: Linsengroße, blau-rote Knötchen an Fingern und Zehen bei hohem Fieber – welche Erkrankung?
     antworten:
       - Rheumatisches Fieber
@@ -160,6 +176,7 @@ fragen:
     erklaerung: Osler-Knötchen entstehen durch Mikroembolien bei bakterieller Endokarditis.
 
   - folie: 11
+    thema: Perikarditis und Myokarditis
     frage: Welcher Auskultationsbefund ist typisch für die Perikarditis sicca?
     antworten:
       - Lederknarren
@@ -170,6 +187,7 @@ fragen:
     erklaerung: Fibrin im Perikardspalt verursacht Reibung. Abgeschwächte Herztöne gehören zur Perikarditis exsudativa.
 
   - folie: 11
+    thema: Perikarditis und Myokarditis
     frage: Was ist die gefürchtete Komplikation einer Myokarditis?
     antworten:
       - Plötzlicher Herztod, v. a. bei körperlicher Belastung
@@ -179,6 +197,7 @@ fragen:
     richtig: A
 
   - folie: 12
+    thema: Perikarditis und Myokarditis
     frage: Welche Herzform zeigt das Röntgenbild bei einer Perikarditis exsudativa?
     antworten:
       - Zottenherz
@@ -189,6 +208,7 @@ fragen:
     erklaerung: Zottenherz = Perikarditis sicca, Panzerherz = chronisch-konstriktive Perikarditis.
 
   - folie: 12
+    thema: Angina pectoris
     frage: Was unterscheidet die stabile von der instabilen Angina pectoris?
     antworten:
       - Bei der stabilen verschwinden die Beschwerden in Ruhe.
@@ -198,6 +218,7 @@ fragen:
     richtig: A
 
   - folie: 13
+    thema: Herzinfarkt
     frage: Was unterscheidet den Myokardinfarkt von der Angina pectoris?
     antworten:
       - Beim Infarkt ist die Ischämie irreversibel mit Nekrose.
@@ -207,6 +228,7 @@ fragen:
     richtig: A
 
   - folie: 13
+    thema: Herzinfarkt
     frage: Bei welchen Patienten fehlen die Schmerzen beim Herzinfarkt besonders häufig?
     antworten:
       - Bei Kindern
@@ -217,6 +239,7 @@ fragen:
     erklaerung: Ca. 20 % der Infarkte verlaufen ohne Schmerzen. Bei Frauen oft nur Oberbauchschmerzen und Übelkeit.
 
   - folie: 14
+    thema: Herzinfarkt
     frage: Welche Laborwerte sind herzmuskelspezifisch?
     antworten:
       - Troponin T
@@ -227,6 +250,7 @@ fragen:
     erklaerung: CK und Myoglobin kommen in jedem Muskel vor.
 
   - folie: 14
+    thema: Herzinfarkt
     frage: Wie lagert man einen Patienten mit Herzinfarkt, der bei Bewusstsein ist?
     antworten:
       - Flach auf dem Rücken
@@ -237,6 +261,7 @@ fragen:
     erklaerung: Zur Herzentlastung. Bei Bewusstlosigkeit stabile Seitenlage, ohne Atmung Reanimation.
 
   - folie: 15
+    thema: Herzrhythmusstörungen
     frage: Was entspricht im EKG der Kammererregung?
     antworten:
       - P-Welle
@@ -247,6 +272,7 @@ fragen:
     erklaerung: P = Vorhoferregung, T = Erregungsrückbildung.
 
   - folie: 16
+    thema: Herzrhythmusstörungen
     frage: Was versteht man beim Vorhofflimmern unter einem Pulsdefizit?
     antworten:
       - Der Puls ist an beiden Armen unterschiedlich.
@@ -257,6 +283,7 @@ fragen:
     erklaerung: Nur jede 2. oder 3. Erregung wird auf die Kammer übertragen – deshalb überlebt der Patient.
 
   - folie: 16
+    thema: Herzrhythmusstörungen
     frage: Was ist eine physiologische Ursache einer Bradykardie?
     antworten:
       - Fieber
@@ -267,6 +294,7 @@ fragen:
     erklaerung: Fieber, Hyperthyreose und Anämie verursachen eine Tachykardie.
 
   - folie: 17
+    thema: Herzrhythmusstörungen
     frage: Was kennzeichnet den AV-Block 3. Grades?
     antworten:
       - Die Überleitung ist nur verzögert und wird nicht bemerkt.
@@ -277,6 +305,7 @@ fragen:
     erklaerung: Das His-Bündel übernimmt als Ersatzzentrum. Gefürchtet ist der Adam-Stokes-Anfall.
 
   - folie: 17
+    thema: Herzrhythmusstörungen
     frage: Nach wie vielen Sekunden Asystolie treten beim Adam-Stokes-Anfall Krämpfe auf (Fehldiagnose Epilepsie)?
     antworten:
       - 3–5 Sekunden

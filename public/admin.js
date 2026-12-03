@@ -110,11 +110,24 @@
       ds.dataset.key = deckKey;
       ds.textContent = '';
       if (!state.deckId) ds.appendChild(new Option('– Fragensatz wählen –', ''));
+      // Dateien mit Themen als Gruppe: „Alle Fragen“ und darunter die Teil-Fragensätze
+      const groups = new Map();
       for (const d of state.decks) {
+        if (d.parent) {
+          groups.get(d.parent)?.appendChild(new Option(`${d.topic} (${d.count})`, d.id));
+          continue;
+        }
         const o = new Option(d.error ? `⚠ ${d.id} (fehlerhaft)` : `${d.title} (${d.count})`, d.id);
         o.disabled = !!d.error;
         if (d.error) o.title = d.error;
-        ds.appendChild(o);
+        if (!d.error && state.decks.some((x) => x.parent === d.id)) {
+          const g = el('optgroup');
+          g.label = d.title;
+          o.text = `Alle Fragen (${d.count})`;
+          g.appendChild(o);
+          groups.set(d.id, g);
+          ds.appendChild(g);
+        } else ds.appendChild(o);
       }
       ds.value = state.deckId || '';
     }

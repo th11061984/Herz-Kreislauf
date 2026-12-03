@@ -3,6 +3,7 @@ titel: "4. Pathologie Gefäßsystem"
 
 fragen:
   - folie: 1
+    thema: Arterielle Hypertonie
     frage: Ab welchem Wert spricht man von einer Hypertonie Grad 2?
     antworten:
       - Ab 140/90 mmHg
@@ -13,6 +14,7 @@ fragen:
     erklaerung: "Merke: Systole +20, Diastole +10 – Grad 1 ab 140/90, Grad 2 ab 160/100, Grad 3 ab 180/110 mmHg."
 
   - folie: 1
+    thema: Arterielle Hypertonie
     frage: Wie häufig ist die Ursache einer Hypertonie unbekannt?
     antworten:
       - In ca. 10 %
@@ -22,6 +24,7 @@ fragen:
     richtig: C
 
   - folie: 2
+    thema: Arterielle Hypertonie
     frage: Welche Symptome verursacht eine Hypertonie meistens?
     antworten:
       - Starke Kopfschmerzen
@@ -32,6 +35,7 @@ fragen:
     erklaerung: Die übrigen Beschwerden sind möglich, aber uncharakteristisch – deshalb wird Hypertonie oft spät entdeckt.
 
   - folie: 2
+    thema: Arterielle Hypertonie
     frage: Wie sollte der Blutdruck zur Diagnose einer Hypertonie gemessen werden?
     antworten:
       - Einmalig direkt nach dem Treppensteigen
@@ -41,6 +45,7 @@ fragen:
     richtig: B
 
   - folie: 3
+    thema: Aneurysma
     frage: Was kennzeichnet ein Aneurysma dissecans?
     antworten:
       - Alle 3 Wandschichten sind ausgesackt.
@@ -51,6 +56,7 @@ fragen:
     erklaerung: Alle 3 Schichten = Aneurysma verum, umgebautes Hämatom = Aneurysma spurium.
 
   - folie: 3
+    thema: Arterielle Hypotonie
     frage: Ab welchem Wert spricht man von einer arteriellen Hypotonie?
     antworten:
       - Unter 120/80 mmHg
@@ -60,6 +66,7 @@ fragen:
     richtig: C
 
   - folie: 4
+    thema: Arteriosklerose
     frage: Welche Fettstoffwechsel-Konstellation begünstigt eine Arteriosklerose?
     antworten:
       - LDL erhöht, HDL erniedrigt
@@ -69,6 +76,7 @@ fragen:
     richtig: A
 
   - folie: 4
+    thema: Arteriosklerose
     frage: Welche sind Hauptrisikofaktoren der Arteriosklerose?
     antworten:
       - Hypertonie
@@ -79,6 +87,7 @@ fragen:
     erklaerung: Dazu kommt die Hyperlipidämie. Merke – Arteriosklerose verursacht Hypertonie und Hypertonie verursacht Arteriosklerose.
 
   - folie: 5
+    thema: pAVK
     frage: Ein Patient mit pAVK hat eine beschwerdefreie Gehstrecke von 150 m. Welches Stadium liegt vor?
     antworten:
       - Stadium 1
@@ -89,6 +98,7 @@ fragen:
     erklaerung: 2a über 200 m, 2b unter 200 m. Stadium 3 = Ruheschmerz, Stadium 4 = Nekrose/Gangrän.
 
   - folie: 6
+    thema: Akuter arterieller Verschluss
     frage: Wie lagert man das Bein bei einem akuten arteriellen Verschluss?
     antworten:
       - Hochlagern und kühlen
@@ -99,6 +109,7 @@ fragen:
     erklaerung: 6 × P – Notfall, 112! Die Tieflagerung erhält eine noch mögliche Durchblutung.
 
   - folie: 6
+    thema: pAVK
     frage: Wozu dient die Ratschow-Lagerungsprobe?
     antworten:
       - Nachweis einer tiefen Beinvenenthrombose
@@ -109,6 +120,7 @@ fragen:
     erklaerung: Das betroffene Bein ist blasser, die Venen füllen sich schlechter.
 
   - folie: 7
+    thema: Raynaud-Syndrom
     frage: Welche Farbabfolge beschreibt das Trikolore-Phänomen beim Raynaud-Syndrom?
     antworten:
       - Rot – blau – weiß
@@ -118,6 +130,7 @@ fragen:
     richtig: B
 
   - folie: 7
+    thema: Migräne
     frage: Womit beginnt eine Migräne häufig?
     antworten:
       - Mit Sehstörungen wie Aura, Flimmern, Tunnelblick
@@ -128,6 +141,7 @@ fragen:
     erklaerung: Pathomechanismus – erst Vasokonstriktion, dann Vasodilatation der Hirnarterien.
 
   - folie: 8
+    thema: Arteriitis temporalis
     frage: Was ist die gefürchtete Komplikation einer unbehandelten Arteriitis temporalis?
     antworten:
       - Erblindung
@@ -138,6 +152,7 @@ fragen:
     erklaerung: Häufig assoziiert mit Polymyalgia rheumatica. Typisch – halbseitiger Schläfenkopfschmerz, Schmerz beim Kauen.
 
   - folie: 9
+    thema: Varizen und Thrombophlebitis
     frage: Was ist die Hauptursache von Varizen?
     antworten:
       - Arteriosklerose
@@ -148,6 +163,7 @@ fragen:
     erklaerung: Begünstigend wirken stehende/sitzende Tätigkeit, Adipositas, Schwangerschaft, Rechtsherzinsuffizienz.
 
   - folie: 9
+    thema: Varizen und Thrombophlebitis
     frage: Was ist eine Thrombophlebitis?
     antworten:
       - Thrombose der tiefen Beinvenen
@@ -157,6 +173,7 @@ fragen:
     richtig: B
 
   - folie: 10
+    thema: Tiefe Beinvenenthrombose
     frage: Welche drei Faktoren bilden die Virchow-Trias?
     antworten:
       - Veränderung der Blutzusammensetzung
@@ -166,6 +183,7 @@ fragen:
     richtig: [A, B, C]
 
   - folie: 11
+    thema: Tiefe Beinvenenthrombose
     frage: Welches Zeichen spricht für eine tiefe Beinvenenthrombose?
     antworten:
       - Abgeschwächte Fußpulse
@@ -176,6 +194,7 @@ fragen:
     erklaerung: Abgeschwächte Pulse, Ratschow-Probe und kaltes blasses Bein gehören zur pAVK. Bei der Thrombose sind die Pulse vorhanden, das Bein ist warm und gerötet.
 
   - folie: 11
+    thema: Tiefe Beinvenenthrombose
     frage: Was prüft man mit dem Meyer-Zeichen?
     antworten:
       - Schmerz beim Abknicken des Fußes nach oben
@@ -186,6 +205,7 @@ fragen:
     erklaerung: Homans = Fuß fußrückenwärts abknicken, Payr = Druck auf die Fußsohle. Achtung – der Thrombus könnte sich lösen!
 
   - folie: 12
+    thema: Ulcus cruris venosum
     frage: Wo befindet sich ein venöses Ulcus cruris meistens?
     antworten:
       - An der Ferse

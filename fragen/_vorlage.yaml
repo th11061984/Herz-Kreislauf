@@ -6,6 +6,8 @@ titel: Titel der Vorlesung (erscheint oben in der App)
 
 fragen:
   - folie: 1                       # Foliennummer (nur zur Orientierung)
+    # thema: Herzinfarkt             # optional – Fragen mit gleichem Thema lassen sich einzeln starten;
+    #                                  dann braucht JEDE Frage der Datei ein Thema
     frage: Wie lautet die Frage?
     antworten:                     # 2 bis 10 Antworten, werden A, B, C … genannt
       - Erste Antwort
