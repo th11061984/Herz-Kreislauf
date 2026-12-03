@@ -86,7 +86,14 @@ function adminState() {
   const q = currentQuestion();
   const s = publicState();
   s.participants = connectedParticipants().sort((a, b) => a.name.localeCompare(b.name, 'de'));
-  s.decks = loadAllDecks().map((d) => ({ id: d.id, title: d.title, count: d.questions.length, error: d.error || null }));
+  s.decks = loadAllDecks().map((d) => ({
+    id: d.id,
+    title: d.title,
+    count: d.questions.length,
+    error: d.error || null,
+    parent: d.parent || null,
+    topic: d.topic || null,
+  }));
   s.deckId = state.deck ? state.deck.id : null;
   s.slides = state.deck ? state.deck.questions.map((x, i) => ({ index: i, slide: x.slide })) : [];
   if (q) {

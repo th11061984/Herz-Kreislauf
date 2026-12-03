@@ -43,6 +43,21 @@ fragen:
 - Prüfen: `npm run check`. Das passiert auch automatisch bei jedem Push (GitHub Actions) und beim Docker-Build,
   ein Tippfehler kann also nie live gehen.
 
+### Themen innerhalb einer Datei
+
+Damit man auch nur die Fragen zu einer Krankheit starten kann, bekommt jede Frage ein `thema:`:
+
+```yaml
+  - folie: 13
+    thema: Herzinfarkt
+    frage: Was unterscheidet den Myokardinfarkt von der Angina pectoris?
+```
+
+- In der Admin-Auswahl erscheint die Datei dann als Gruppe: „Alle Fragen“ und darunter jedes Thema mit seinen Fragen
+  (in der Reihenfolge, in der die Themen zuerst vorkommen). Die Foliennummern bleiben erhalten.
+- Entweder bekommen **alle** Fragen einer Datei ein Thema oder keine – `npm run check` meldet sonst die Frage ohne Thema.
+- Auf gleiche Schreibweise achten, sonst entsteht ein neues Thema.
+
 Bearbeiten geht direkt auf GitHub (Datei öffnen → Stift-Symbol), per Pull Request oder lokal.
 
 ## Lokal starten

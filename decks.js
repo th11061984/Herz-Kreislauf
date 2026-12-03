@@ -21,7 +21,18 @@ function letterToIndex(value, optionCount, where) {
   return idx;
 }
 
+// Kurzform für die id eines Teil-Fragensatzes, z. B. "Herzrhythmusstörungen" → "herzrhythmusstoerungen"
+function slugify(text) {
+  return text
+    .toLowerCase()
+    .replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
+    .normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
 function parseDeck(id, text) {
+  if (id.includes('~')) throw new Error(`${id}: der Dateiname darf kein "~" enthalten (trennt Datei und Thema)`);
   const raw = yaml.load(text);
   if (!raw || typeof raw !== 'object') throw new Error(`${id}: Datei ist leer oder kein gültiges YAML`);
   if (!Array.isArray(raw.fragen) || raw.fragen.length === 0) {
@@ -31,6 +42,7 @@ function parseDeck(id, text) {
     const where = `${id}, Frage ${i + 1}${q && q.folie != null ? ` (Folie ${q.folie})` : ''}`;
     if (!q || typeof q !== 'object') throw new Error(`${where}: ungültiger Eintrag`);
     if (!q.frage || typeof q.frage !== 'string') throw new Error(`${where}: "frage:" fehlt`);
+    if (q.thema != null && (typeof q.thema !== 'string' || !slugify(q.thema))) throw new Error(`${where}: "thema:" ist ungültig`);
     if (!Array.isArray(q.antworten) || q.antworten.length < 2) {
       throw new Error(`${where}: mindestens zwei "antworten:" nötig`);
     }
@@ -50,9 +62,29 @@ function parseDeck(id, text) {
       correct,
       multi: correct.length > 1,
       explanation: q.erklaerung ? String(q.erklaerung).trim() : '',
+      topic: q.thema ? q.thema.trim() : null,
     };
   });
-  return { id, title: raw.titel ? String(raw.titel) : id, questions };
+  const title = raw.titel ? String(raw.titel) : id;
+  return { id, title, questions, topics: groupTopics(id, title, questions) };
+}
+
+// Teil-Fragensätze je "thema:" (Reihenfolge = erstes Auftreten in der Datei)
+function groupTopics(id, title, questions) {
+  if (questions.every((q) => !q.topic)) return [];
+  const missing = questions.findIndex((q) => !q.topic);
+  if (missing >= 0) {
+    throw new Error(`${id}, Frage ${missing + 1} (Folie ${questions[missing].slide}): "thema:" fehlt – entweder bekommen alle Fragen der Datei ein Thema oder keine`);
+  }
+  const topics = new Map();
+  for (const q of questions) {
+    const slug = slugify(q.topic);
+    const t = topics.get(slug);
+    if (t && t.topic !== q.topic) throw new Error(`${id}: die Themen "${t.topic}" und "${q.topic}" ergeben dieselbe Kurzform "${slug}"`);
+    if (t) t.questions.push(q);
+    else topics.set(slug, { id: `${id}~${slug}`, title: `${title} – ${q.topic}`, topic: q.topic, parent: id, questions: [q] });
+  }
+  return [...topics.values()];
 }
 
 function listDeckFiles() {
@@ -64,21 +96,29 @@ function listDeckFiles() {
 }
 
 // Liefert alle Fragensätze; fehlerhafte Dateien werden mit Fehlermeldung aufgeführt.
+// Teil-Fragensätze (je Thema) folgen direkt auf ihre Datei und haben "parent" gesetzt.
 function loadAllDecks() {
-  return listDeckFiles().map((file) => {
+  return listDeckFiles().flatMap((file) => {
     const id = file.replace(/\.ya?ml$/i, '');
     try {
-      return parseDeck(id, fs.readFileSync(path.join(FRAGEN_DIR, file), 'utf8'));
+      const deck = parseDeck(id, fs.readFileSync(path.join(FRAGEN_DIR, file), 'utf8'));
+      return [deck, ...deck.topics];
     } catch (err) {
-      return { id, title: id, questions: [], error: err.message };
+      return [{ id, title: id, questions: [], error: err.message }];
     }
   });
 }
 
+// id "03-pathologie-herz" lädt die ganze Datei, "03-pathologie-herz~herzinfarkt" nur ein Thema
 function loadDeck(id) {
-  const file = listDeckFiles().find((f) => f.replace(/\.ya?ml$/i, '') === id);
+  const [fileId, slug] = id.split('~');
+  const file = listDeckFiles().find((f) => f.replace(/\.ya?ml$/i, '') === fileId);
   if (!file) throw new Error(`Fragensatz "${id}" nicht gefunden`);
-  return parseDeck(id, fs.readFileSync(path.join(FRAGEN_DIR, file), 'utf8'));
+  const deck = parseDeck(fileId, fs.readFileSync(path.join(FRAGEN_DIR, file), 'utf8'));
+  if (slug == null) return deck;
+  const topic = deck.topics.find((t) => t.id === id);
+  if (!topic) throw new Error(`Fragensatz "${id}" nicht gefunden`);
+  return topic;
 }
 
 module.exports = { loadAllDecks, loadDeck, LETTERS, FRAGEN_DIR };

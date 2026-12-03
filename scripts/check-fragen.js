@@ -10,6 +10,8 @@ for (const d of decks) {
   if (d.error) {
     failed = true;
     console.error(`✗ ${d.error}`);
+  } else if (d.parent) {
+    console.log(`    · ${d.topic} – ${d.questions.length} (${d.id})`);
   } else {
     console.log(`✓ ${d.id}: "${d.title}" – ${d.questions.length} Fragen`);
   }
